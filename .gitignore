@@ -1,0 +1,10 @@
+.direnv/
+.build/
+.swiftpm/
+xcuserdata/
+.DS_Store
+/PLAN.md
+/tmp/
+/result
+
+# project entries below, everything above is managed by template-sync
